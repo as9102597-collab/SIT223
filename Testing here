@@ -1,1 +1,5 @@
-testin
+git --version
+
+git config --global user.name "Anjali"
+
+git config --global user.email "as9102597@gmail.com"
